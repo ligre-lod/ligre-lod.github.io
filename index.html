@@ -59,21 +59,6 @@
       flex-wrap: wrap;
     }
 
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      font-weight: 700;
-      font-size: 1.1rem;
-      text-decoration: none;
-      color: var(--text);
-    }
-
-    .brand img {
-      width: 32px;
-      height: 32px;
-    }
-
     nav {
       display: flex;
       gap: 1.5rem;
@@ -197,10 +182,6 @@
 </head>
 <body>
   <header>
-<!--    <a class="brand" href="/">-->
-<!--      <img src="assets/favicon.svg" alt="LiGre" />-->
-<!--      LiGre-->
-<!--    </a>-->
     <nav>
       <a href="/">Home</a>
       <a href="https://ligre-lod.github.io/query-interface/">Search</a>
@@ -241,10 +222,10 @@
       <div class="card">
         <h2>Data</h2>
         <p>
-          The Lemma Bank is exposed as RDF through a SPARQL endpoint, and
-          individual lemmas can be browsed as Linked Data resources via
-          LodView. Use the query interface to search and filter the lemma
-          bank directly.
+          The LiGre Knowledge Base is published as one RDF file that is queried
+          with SPARQL in the browser, without a server. Use the query interface
+          to search and filter the lemma bank and to browse individual lemmas
+          as Linked Data resources.
         </p>
         <a class="more" href="https://ligre-lod.github.io/query-interface/">
           Search the Lemma Bank &rarr;
