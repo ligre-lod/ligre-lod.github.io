@@ -1,14 +1,28 @@
 <!doctype html>
-<!-- https://ligre-lod.github.io/sparql opens the SPARQL page of https://ligre-lod.github.io/ligre_lemmabank/ -->
+<!--
+  https://ligre-lod.github.io/sparql/ is the SPARQL page of https://ligre-lod.github.io/ligre_lemmabank/ at a short
+  address. This page loads that website, which sees from the address that it must show the SPARQL page (see
+  site/src/config.ts in ligre-lod/ligre_lemmabank), so it never has to change when the website does.
+-->
 <html lang="en">
 <head>
   <meta charset="utf-8" />
   <title>LiGre — SPARQL</title>
   <script>
-    location.replace('/ligre_lemmabank/?sparql');
+    fetch('/ligre_lemmabank/')
+      .then((response) => {
+        if (!response.ok) throw new Error(response.status);
+        return response.text();
+      })
+      .then((html) => {
+        document.open();
+        document.write(html);
+        document.close();
+      })
+      .catch(() => location.replace('/ligre_lemmabank/?sparql'));
   </script>
 </head>
 <body>
-  <p><a href="/ligre_lemmabank/?sparql">Query LiGre with SPARQL</a></p>
+  <noscript><p>The SPARQL page of LiGre needs JavaScript.</p></noscript>
 </body>
 </html>
