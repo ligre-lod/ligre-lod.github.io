@@ -203,7 +203,8 @@
 <!--    </a>-->
     <nav>
       <a href="/">Home</a>
-      <a href="https://ligre-lod.github.io/query-interface/">Search</a>
+      <a href="/ligre_lemmabank/">Search</a>
+      <a href="/sparql/">SPARQL</a>
       <a href="https://github.com/ligre-lod" target="_blank" rel="noopener noreferrer">GitHub</a>
     </nav>
   </header>
@@ -212,8 +213,11 @@
     <h1>LiGre</h1>
     <p class="tagline">A Lemma Bank for Ancient Greek via Linked Data</p>
     <div class="cta-group">
-      <a class="btn btn-primary" href="https://ligre-lod.github.io/query-interface/">
+      <a class="btn btn-primary" href="/ligre_lemmabank/">
         Search the Lemma Bank
+      </a>
+      <a class="btn btn-secondary" href="/sparql/">
+        Query with SPARQL
       </a>
       <a class="btn btn-secondary" href="https://lila-erc.eu/" target="_blank" rel="noopener noreferrer">
         About LiLa &#8599;
@@ -241,12 +245,14 @@
       <div class="card">
         <h2>Data</h2>
         <p>
-          The Lemma Bank is exposed as RDF through a SPARQL endpoint, and
-          individual lemmas can be browsed as Linked Data resources via
-          LodView. Use the query interface to search and filter the lemma
-          bank directly.
+          Search and filter the lemmas, open the page of each lemma, or
+          query the Lemma Bank with SPARQL, together with the corpora and
+          linksets linked to it. Everything runs in your browser. All data
+          can also be
+          <a href="https://github.com/ligre-lod/ligre_lemmabank/releases" target="_blank" rel="noopener noreferrer">downloaded</a>
+          per release.
         </p>
-        <a class="more" href="https://ligre-lod.github.io/query-interface/">
+        <a class="more" href="/ligre_lemmabank/">
           Search the Lemma Bank &rarr;
         </a>
       </div>
